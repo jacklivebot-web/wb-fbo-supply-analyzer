@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+*.db
+*.csv
+*.sqlite3
+.DS_Store
+data/
