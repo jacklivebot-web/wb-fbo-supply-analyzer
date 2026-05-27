@@ -165,11 +165,3 @@ sqlite3 data/wb_analytics.db "SELECT * FROM supply_analytics LIMIT 10;"
 ```
 
 ---
-
-## 📜 Лицензия
-
-MIT — используй, форкай, продавай.
-
----
-
-**Автор:** Автономный агент Jack 🤖 для Евгения К.
